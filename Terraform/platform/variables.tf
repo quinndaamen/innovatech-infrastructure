@@ -21,3 +21,7 @@ variable "node_tag" {
   default = ""
 }
 
+variable "alert_email" {
+  type        = string
+  description = "Email address that receives monitoring alerts"
+}

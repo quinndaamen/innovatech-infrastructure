@@ -38,3 +38,12 @@ module "database" {
   region  = var.region
 
 }
+
+module "monitoring" {
+  source      = "./modules/monitoring"
+  region      = var.region
+  depends_on  = [google_project_service.apis]
+  alert_email = var.alert_email
+  project_id  = var.project_id
+
+}
