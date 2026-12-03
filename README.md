@@ -76,3 +76,113 @@ More things I implemented were:
 - GitHub Actions
 - Self-hosted GitHub Runner
 - Docker
+
+
+### Case Study 2
+
+**Status: Finished**
+
+Case Study 2 is focussed on building on the previously created infrastructure but now adding an on-premise network and adding an SOAR system
+
+The core of the project i have implemented is an Elastic stack SOAR solution that could detect and respond to set threaths. In my case i was able to create an alert for failed log-in attempts on an ubuntu and windows server running inside of the simulated on-premise network.
+
+More things I implemented were:
+
+- Private DNS Resolve using Bind9
+- A private Elastic stack
+- A Wireguard VPN connection between AWS and the on-premise network (could not implement due to problems)
+- Dashboard for visualizing security events and System metrics
+
+
+## Technologies Used
+
+### Infrastructure
+
+- Terraform
+- AWS CLI
+- AWS:
+  - EC2
+  - ECS
+  - ECR
+  - S3
+  - VPC
+  - Wireguard instance
+- Educloud (private cloud/on-premise)
+  - Bind9
+  - OPNsense
+  - Wireguard
+
+### Monitoring
+
+- Elastic Stack:
+  - Elasticsearch
+  - Kibana
+  - Logstash
+
+
+
+### Case Study 3
+
+**Status: Finished**
+
+For case study 3 i decided to start from scratch again and also use GCP (google cloud platform). This is because i would not need to reuse any of the previously made infrastructure, and i would use google because i have no experience with it and i tought it would be a nice challenge.
+
+For this project the main thing i made was an HR application for on and offboarding users. an Admin would login using Keycloak to portal.innovatech.qvnn.me (i got an own domain for this project). and then based on their role get either redirected to the on/offboarding page or to the employee's vdi desktop page. 
+
+An user with the role admin or hr-admin are able to on and offboard users by filling in their name, email, departement and role (hr-staff, developter). These two differ in the applications that are installed to their vdi image
+
+More things I implemented were:
+
+- Custom VDI image per role (HR-staff: libreoffice, developer: nano)
+- Archiving desktop data upon offboarding
+- Using my own domain for acessing the application
+- Keycloak authentication and oauth2-proxy
+- Automated on and offboarding
+
+
+
+## Technologies Used
+
+### Infrastructure
+- Terraform
+- GCP:
+  - GKE
+    - Namespace
+    - Node pools
+  - Artifact Repository
+  - Secrets manager
+  - Cloud NAT (biggest improvement)
+  - Cloud SQL
+
+- Webtop VDI image
+
+### Monitoring
+- Google Cloud Monitoring
+
+### Automation
+- Python:
+  - Portal
+  - Worker
+
+- Helm 
+
+### Identity & Access Management
+- Keycloak
+
+
+
+## Architecture
+
+Each case study has its own architecture, with different technologies and design decisions.
+
+### Case Study 1 - AWS Infrastructure
+
+![AWS Architecture](docs/images/cs1-architecture.png)
+
+### Case Study 2 - Hybrid Infrastructure
+
+![Hybrid Architecture](docs/images/cs2-architecture.png)
+
+### Case Study 3 - GCP HR Infrastructure
+
+![GCP Architecture](docs/images/cs3-architecture.png)
