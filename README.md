@@ -177,12 +177,12 @@ Each case study has its own architecture, with different technologies and design
 
 ### Case Study 1 - AWS Infrastructure
 
-![AWS Architecture](docs/images/cs1-architecture.png)
+![AWS Architecture](Docs/images/cs1-architecture.png)
 
 ### Case Study 2 - Hybrid Infrastructure
 
-![Hybrid Architecture](docs/images/cs2-architecture.png)
+![Hybrid Architecture](Docs/images/cs2-architecture.png)
 
 ### Case Study 3 - GCP HR Infrastructure
 
-![GCP Architecture](docs/images/cs3-architecture.png)
+![GCP Architecture](Docs/images/cs3-architecture.png)
