@@ -30,7 +30,7 @@ The project was created across different Case Studies:
 
 **Status: Finished**
 
-Case Study 1 focused on building a resilient and scalable AWS infrastructure using Infrastructure as Code and DevOps practices.
+[Case Study 1](https://github.com/quinndaamen/innovatech-infrastructure/tree/main/Docs/CS1) focused on building a resilient and scalable AWS infrastructure using Infrastructure as Code and DevOps practices.
 
 I started the implementation by making a network using Terraform and building on top of that using a structured file system for all the components in the network. A big part of this phase was to implement an autoscalable web server, which I completed by using ECS Fargate as the compute and CloudWatch as the autoscaling metric.
 
