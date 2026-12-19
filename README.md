@@ -44,6 +44,10 @@ More things I implemented were:
 - Transit Gateway connectivity between the VPCs.
 - VPC endpoints to allow private services to communicate with AWS services without direct internet access.
 
+### Case Study 1 - AWS Infrastructure
+
+![AWS Architecture](Docs/images/cs1-architecture.png)
+
 ## Technologies Used
 
 ### Infrastructure
@@ -93,6 +97,9 @@ More things I implemented were:
 - A Wireguard VPN connection between AWS and the on-premise network (could not implement due to problems)
 - Dashboard for visualizing security events and System metrics
 
+### Case Study 2 - Hybrid Infrastructure
+
+![Hybrid Architecture](Docs/images/cs2-architecture.png)
 
 ## Technologies Used
 
@@ -139,7 +146,9 @@ More things I implemented were:
 - Keycloak authentication and oauth2-proxy
 - Automated on and offboarding
 
+### Case Study 3 - GCP HR Infrastructure
 
+![GCP Architecture](Docs/images/cs3-architecture.png)
 
 ## Technologies Used
 
@@ -169,20 +178,3 @@ More things I implemented were:
 ### Identity & Access Management
 - Keycloak
 
-
-
-## Architecture
-
-Each case study has its own architecture, with different technologies and design decisions.
-
-### Case Study 1 - AWS Infrastructure
-
-![AWS Architecture](Docs/images/cs1-architecture.png)
-
-### Case Study 2 - Hybrid Infrastructure
-
-![Hybrid Architecture](Docs/images/cs2-architecture.png)
-
-### Case Study 3 - GCP HR Infrastructure
-
-![GCP Architecture](Docs/images/cs3-architecture.png)
