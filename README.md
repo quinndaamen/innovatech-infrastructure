@@ -86,7 +86,7 @@ More things I implemented were:
 
 **Status: Finished**
 
-Case Study 2 is focussed on building on the previously created infrastructure but now adding an on-premise network and adding an SOAR system
+[Case Study 2](https://github.com/quinndaamen/innovatech-infrastructure/tree/main/Docs/CS2) is focussed on building on the previously created infrastructure but now adding an on-premise network and adding an SOAR system
 
 The core of the project i have implemented is an Elastic stack SOAR solution that could detect and respond to set threaths. In my case i was able to create an alert for failed log-in attempts on an ubuntu and windows server running inside of the simulated on-premise network.
 
