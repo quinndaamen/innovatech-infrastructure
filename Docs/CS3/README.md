@@ -10,7 +10,7 @@ The focus was on monitoring infrastructure, collecting metrics, visualizing syst
 
 ## Architecture
 
-![Network Diagram](Images/networkdiagram.png)
+![Network Diagram](Docs/images/networkdiagram.png)
 
 The infrastructure builds upon the previously developed AWS environment and introduces additional components for centralized monitoring.
 
